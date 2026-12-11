@@ -2,6 +2,7 @@
 title:  "One Shot: Minutes of Silence, Occasionally Interrupted By"
 date:   2026-07-11
 categories: ai tools
+comments: true
 ---
 Useful little HTML thingy Claude slopped out:
 

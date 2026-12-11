@@ -2,6 +2,7 @@
 title:  "My Stance on AI"
 date:   2026-12-11
 categories: ai life
+comments: true
 ---
 My mother professionally worked in photography for at least a decade. She got an art degree, lived through arguably the most major technological leaps the field ever saw. She started on film, developing photos by hand in a chemically saturated, migraine-inducing darkroom. She watched the laughable first attempts at digital. Then watched as it suddenly got much better. Then came Photoshop, then mobile phones, and then...
 
@@ -48,7 +49,7 @@ Even if they are? I really don't care. They're clearly accomplishing big things,
 
 Or, to interpret this claim a different way:
 
-# They're stealing!
+# They're *stealing*!
 
 I really, really, really, REALLY...
 
