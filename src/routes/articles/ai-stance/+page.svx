@@ -1,0 +1,85 @@
+---
+title:  "My Stance on AI"
+date:   2026-12-11
+categories: ai life
+---
+My mother professionally worked in photography for at least a decade. She got an art degree, lived through arguably the most major technological leaps the field ever saw. She started on film, developing photos by hand in a chemically saturated, migraine-inducing darkroom. She watched the laughable first attempts at digital. Then watched as it suddenly got much better. Then came Photoshop, then mobile phones, and then...
+
+Well, she doesn't do photography as her primary career anymore. She now does something significantly more... boring.
+
+That hasn't stopped her from continuing to love photography. I never once saw her break down and give up entirely on her craft just because the world passed it by. She picked up the technological innovations and rolled with them.
+
+Now, it's my turn.
+
+# I will be very blunt here.
+
+I would rather have my use of AI be known upfront than form any associations with what I would consider very hostile, unsavory, and generally misled people: yes, I'm using it. I will continue to use it, and I believe, in my position, it is pointless not to, especially for programming. My friends, family, and coworkers all use it, and I'm not about to start shunning them on an ideological basis just because some random internet fandombrains tell me I should.
+
+I have always been of the mindset of just wanting to get stuff done. If something is possible to be done with little effort, then its probably better and more realistic to spend time developing a skill that does take effort. Unfortunately, we are all are coming to grips with the fact that programming, as in writing the actual code itself, is effectively a solved problem.
+
+Yes, I mean *solved*. I say this from the perspective of someone terminally obsessed with computers and programming from a very young age, and have been seriously studying since I was about 14. I would not have been willing to say what I am saying even 6 months ago, when LLMs were only useful for autocomplete, brainstorming, and generating individual functions that you'd normally slop up from Stack Overflow. Clearly, however, there has been some threshold crossed in the past few months. I don't know what exactly that threshold is, and I don't know if anyone does except maybe those keeping trade secrets among the big AI corpos.
+
+Before, LLMs got caught in infinite loops, reinvented wheels in the image of triangles, and could not scale past a certain point without spaghettifying itself. However, there have been several publications recently proving that AI is now able to able to scale development very, VERY far, and that it is very, *VERY* smart. 
+
+Here's some examples!
+
+- The entire ArtCraft suite (which continues to grow)
+- Several game recompilations, decompilations, and mods
+    - Large Steal Vehicle 5+1 
+    - Switch 2 jailbreaks and emulation
+    - A plethora of "game mashups"
+- Armada OS (I believe large parts of this are vibe-coded/vibe-QA’d)
+- Like a bajillion high-severity CVEs
+- Solving the fucking Riemann Hypothesis and potentially breaking crypto
+
+Now, there are several knee-jerk reactions I've seen to these:
+
+# They don't actually work!
+
+I can only assume these are written by damage control agencies (Adobe especially) or people unwilling to test software on an ideological basis. Everything I have tested thus far has not only worked almost perfectly for my usecase, but in cases where something didn't work, it's either been resolved lightning-speed, or I've submitted my own patches and been welcomed kindly. That last bit is very much in contrast to every anti community I've seen.
+
+# That's not impressive!
+
+I don't even know how removed you can be from the realities of software to claim this. I'm bringing this up because it's common, but, in my opinion, you've either got your head in the sand or are otherwise just a tremendous dumbass for thinking this.
+
+# They're just copying! Stochastic parrot!
+
+Even if they are? I really don't care. They're clearly accomplishing big things, things that people were previously not filling the void of.
+
+Or, to interpret this claim a different way:
+
+# They're stealing!
+
+I really, really, really, REALLY...
+
+don't care.
+
+Programmers are typically cut from the cloth of game modders, Stack Overflow copypasters, and, god forbid, *******. There is generally little consideration given for intellectual property, copyright law, or asking of permission. UNTIL, of course, you get small gaggles of people that can exert their will across social media to harass people out of sharing, forking, and redistributing. All the while, hypocritically not paying their expectations onto the entities they benefit (often steal) from.
+
+I came into programming with the expectation that any code I release, people will do whatever they want with. I understand that not all might feel the same, but I'm tired of pretending that I care. AI has been the mind virus that has revealed the hypocritical colors of many people, and I respect them about as much as they seem to respect me.
+
+# The people prompting are lazy!
+
+Or, maybe they just wouldn't have had the time to do any of this otherwise. Either way, I think the majority of people prompting these problems away would clearly admit that they did not put forth the effort. If they claim otherwise, then sure, they deserve to be laughed at and shunned.
+
+I've spent the past several years focusing, obsessing, and grinding out handwritten code to bring my ideas to life. I've not yet expected a single penny or a modicum of support, and BOY have I not gotten much out of it. Looking back, it seems very pointless. Those hours I sacrificed could have been much better spent with friends or family, or spent making meaningful improvements to my own life, or otherwise doing something that doesn't require 100%, uninterrupted focus for several months at a time. Going forwards, I refuse to make that sacrifice any longer, especially as it's near time for us to establish a family.
+
+I can't help but wonder about the social lives, mental health, and worldliness of those that *don't* come to the realization that few other careers require this much obsession.
+
+# You're ruining the planet!
+
+The resources of the Earth will be pillaged no matter what technology is there to economically incentivize it. Its up to humanity to set reasonable boundaries on the use of these materials. We've repeated this conversation over and over: rare-earth mining, oil extraction, fracking, trash dumping, on and on. I can guarantee NONE of you have been willing to remove yourselves from any chain connected to these, or you're just willfully ignorant to how deeply nested it really is.
+
+Yes, I'm making the "yet you participate in society, curious!" argument, and yes, I think there's actually truth to it when many of the things we use these chains for is largely hedonistic. I am not absolving myself from this, I'm admitting what many others can't. Think about this while you doomscroll YouTube tonight, or bang out some content for those that do. The AI loves sucking down fracked or otherwise atmosphere-poluting fuel plus fresh river water to generate your FYP, served right up to your child-labor manufactured phone, all of powered by rare earth minerals from a strip mine and destined for some mega e-waste trash heap. You do not need entertainment, you do not need social media. Harm reduction need not apply here, you could go do anything else at any time. Unless you’re admitting that you’re addicted to your feed like crack, in which case, well, you should think more about that.
+
+Additionally, any consumer, or even pro-sumer is not using AI in a way that is maxxing out these datacenters. Those people would be the ones flooding the internet with completely hands-off endless splog and AI video spam, and I think we can both agree that the people facilitating those would be better off shot into the cold vacuum of space. I hate sifting through it, you hate sifting through it, but by shaming people using AI with good intentions, you're only further infighting when you could be fighting back. I want more people producing resources that solve problems forever, relieving AI and search engines of the repeated questions.
+
+# You don't even own the code! You didn't make it!
+
+Actually, yes! That's correct! As far as US law is currently concerned, all AI generated material is considered public domain. That's a good thing though? You're getting some of the best open source code ever written as fast as possible, and it's all yours. If you can't figure out what to do with it, then that's on you.
+
+# Listen
+
+The world is terrifying right now. I am DEFINITELY not arguing against that. These are things I couldn't imagine coming to fruition within my lifetime, even my children's lifetimes. But, well, here we are! It's here! The career path I originally envisioned is in tatters! Even if every country on Earth made all of it illegal yesterday, AI would continue to exist. We have got a lot of figuring out to do if humanity wants at all to hold society together, but closing Pandora's Box, well, go ahead and try.
+
+I'm not running this article by an AI. These are my own thoughts and feelings. Do with them what you will, and feel free to give me more points to refute in the comments. Going forwards though, I will be actively deleting anything that I don’t want to see in my spaces. I don’t care about the “both sides” argument anymore. I stay away from "shitting" in your communities, you stay away from shitting on my lawn.
