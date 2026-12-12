@@ -21,23 +21,9 @@
 </svelte:head>
 
 <div class="header-container">
-    <!-- Yes you actually have to do it like this, prove me wrong -->
-    {#await import(`../../src/feeds/${feed.id}/banner.jpg?as=run`) then { default: bannerSrc }}
-        <Img style={bannerStyleStr} src={bannerSrc} />
-    {:catch}
-        {#await import(`../../src/feeds/${feed.id}/banner.jpeg?as=run`) then { default: bannerSrc }}
-            <Img style={bannerStyleStr} src={bannerSrc} />
-        {:catch}
-            {#await import(`../../src/feeds/${feed.id}/banner.png?as=run`) then { default: bannerSrc }}
-                <Img style={bannerStyleStr} src={bannerSrc} />
-            {:catch}
-                <!-- webp goes at the bottom WHERE IT BELONGS -->
-                {#await import(`../../src/feeds/${feed.id}/banner.webp?as=run`) then { default: bannerSrc }}
-                    <Img style={bannerStyleStr} src={bannerSrc} />
-                {/await}
-            {/await}
-        {/await}
-    {/await}
+    {#if feed.banner}
+        <Img style={bannerStyleStr} src={feed.banner} />
+    {/if}
 </div>
 
 <div class="outer-container">

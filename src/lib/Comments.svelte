@@ -50,4 +50,5 @@
 
 <Consent consentable={giscusConsentable}>
     <div class="giscus" use:giscus={pageID}></div>
+    <svelte:fragment slot="noscript">Comments need JavaScript.</svelte:fragment>
 </Consent>

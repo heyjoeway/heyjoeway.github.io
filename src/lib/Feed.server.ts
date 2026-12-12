@@ -23,6 +23,7 @@ import path from 'path';
 
 import { highlightCode } from "$lib/JSUtils.js";
 import { cachedDuringBuild } from '$lib/BuildCache.server';
+import { getPostMediaSrc, getFeedImage } from '$lib/FeedMedia.server';
 
 import {
     type PostedAndEditedDate,
@@ -112,6 +113,7 @@ export async function getFeedPostMedia(feedId: string, postId: string): Promise<
             lastModifiedDate: edited,
             url: `/feeds/${feedId}/${postId}/${mediaFileName}`,
             urlGitHub: await githubLink(path.join(feedsDir, feedId, postId, mediaFileName)),
+            src: getPostMediaSrc(feedId, postId, `${id}${extension.toLowerCase()}`),
             exif: exif
         } as Media;
     }));
@@ -300,6 +302,8 @@ export async function getFeed(feedId: string, includePosts = false): Promise<Fee
         url: `/feeds/${feedId}`,
         rss: `/feeds/${feedId}/feed.rss`,
         urlShort: `${getCname()}/feeds/${feedId}`,
+        banner: getFeedImage(feedId, "banner"),
+        pfp: getFeedImage(feedId, "pfp"),
         posts: undefined
     } as Feed;
     

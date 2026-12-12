@@ -23,4 +23,7 @@
         thumbnail={undefined}
         play_button={undefined}
     />
+    <svelte:fragment slot="noscript">
+        <a href="https://www.youtube.com/watch?v={embed.id}">Watch on YouTube</a>
+    </svelte:fragment>
 </Consent>

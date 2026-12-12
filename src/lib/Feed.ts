@@ -25,6 +25,7 @@ export interface Media {
     date: string;
     lastModifiedDate: string;
     urlGitHub: string;
+    src?: any; // Picture object for svelte-img, or a URL
     exif?: ExifReader.Tags;
 }
 
@@ -47,6 +48,8 @@ export interface Feed {
     url: string;
     rss: string;
     urlShort: string;
+    banner?: any; // Picture objects for svelte-img
+    pfp?: any;
     posts?: Post[]
 }
 
