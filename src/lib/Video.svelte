@@ -49,7 +49,7 @@ video {
             loop
             playsinline
             style:max-height={maxHeight}
-            oncanplay={() => this.muted=true}
+            oncanplay={(e) => e.currentTarget.muted = true}
         >
             <source src={src} type="video/mp4">
             Your browser does not support the video tag.

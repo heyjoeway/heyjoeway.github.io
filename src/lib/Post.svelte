@@ -159,38 +159,10 @@
             maxColWidth={600}
             animate={false}
         >
-            {#if item.extension == ".png"}
-                {#await import(`../../src/feeds/${post.feed.id}/${post.id}/${item.id}.png?as=post`) then { default: src }}
-                    <Image src={src} fullSrc={item.urlGitHub} exif={item.exif} />
-                {/await}
-            {:else if item.extension == ".jpg"}
-                {#await import(`../../src/feeds/${post.feed.id}/${post.id}/${item.id}.jpg?as=post`) then { default: src }}
-                    <Image src={src} fullSrc={item.urlGitHub} exif={item.exif} />
-                {/await}
-            {:else if item.extension == ".jpeg"}
-                {#await import(`../../src/feeds/${post.feed.id}/${post.id}/${item.id}.jpeg?as=post`) then { default: src }}
-                    <Image src={src} fullSrc={item.urlGitHub} exif={item.exif} />
-                {/await}
-            {:else if item.extension == ".webp"}
-                {#await import(`../../src/feeds/${post.feed.id}/${post.id}/${item.id}.webp?as=post`) then { default: src }}
-                    <Image src={src} fullSrc={item.urlGitHub} exif={item.exif} />
-                {/await}
-            {:else if item.extension == ".gif"}
-                {#await import(`../../src/feeds/${post.feed.id}/${post.id}/${item.id}.gif`) then { default: src }}
-                    <Image src={src} fullSrc={item.urlGitHub} exif={item.exif} />
-                {/await}
-            {:else if item.extension == ".svg"}
-                {#await import(`../../src/feeds/${post.feed.id}/${post.id}/${item.id}.svg`) then { default: src }}
-                    <Image src={src} fullSrc={item.urlGitHub} />
-                {/await}
-            {:else if item.extension == ".mp4"}
-                {#await import(`../../src/feeds/${post.feed.id}/${post.id}/${item.id}.mp4`) then { default: src }}
-                    <Video src={src} gifMode={false} />
-                {/await}
-            {:else if item.extension == ".webm"}
-                {#await import(`../../src/feeds/${post.feed.id}/${post.id}/${item.id}.webm`) then { default: src }}
-                    <Video src={src} gifMode={false} />
-                {/await}
+            {#if [".mp4", ".webm"].includes(item.extension.toLowerCase())}
+                <Video src={item.src} gifMode={false} />
+            {:else if item.src}
+                <Image src={item.src} fullSrc={item.urlGitHub} exif={item.exif} />
             {/if}
         </Masonry>
         <div>
