@@ -4,17 +4,21 @@
 -->
 
 <script lang="ts">
-    import { browser } from "$app/environment";
+    import { onMount } from "svelte";
     import { highlightCode } from "$lib/JSUtils.js";
     import Button from "$joeysvelte/Button.svelte";
     
     export let lang: string;
     export let code: string;
+    
+    // Only once mounted: the button needs JS, and this keeps it out of
+    // prerendered pages and RSS, where it can't do anything
+    let mounted = false;
+    onMount(() => mounted = true);
 </script>
 
 <div class="code-container">
-    <!-- Not when server-rendered for RSS, where it can't do anything -->
-    {#if browser}
+    {#if mounted}
     <div class="copy-button">
       <Button
         height="26px"

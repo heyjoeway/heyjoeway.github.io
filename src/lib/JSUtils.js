@@ -75,14 +75,21 @@ function wrapHighlightedLines(inputHtml) {
  * @returns {string}
  */
 export function highlightCode(code, lang) {
-	let out = {
-		value: code
-	};
-	try {
-		out = hljs.highlight(out.value, { language: lang || "" });
-	} catch (e) { console.warn(e) };
+	// Blocks without a (known) language come through as plain text, which
+	// still needs escaping since it's inserted as HTML
+	const html = lang && hljs.getLanguage(lang)
+		? hljs.highlight(code, { language: lang }).value
+		: escapeHtml(code);
 	
-	const linesWrapper = wrapHighlightedLines(out.value);
+	const linesWrapper = wrapHighlightedLines(html);
 	
 	return linesWrapper;
+}
+export function escapeHtml(str) {
+	return str
+		.replace(/&/g, "&amp;")
+		.replace(/</g, "&lt;")
+		.replace(/>/g, "&gt;")
+		.replace(/"/g, "&quot;")
+		.replace(/'/g, "&#39;");
 }

@@ -4,18 +4,6 @@ import { getCname } from '$lib/Utils.server';
 import { arrMax } from '$lib/Utils';
 import type { Post, EmbedYoutube, EmbedSelf } from '$lib/Feed';
 
-// Feed media is only published through Vite (hashed filenames), so resolve it
-// the same way Post.svelte does rather than linking to /feeds/... paths.
-const mediaImages = import.meta.glob(
-    '/src/feeds/**/*.{png,jpg,jpeg,webp}',
-    { query: '?as=post', import: 'default', eager: true }
-) as Record<string, { img: { src: string } }>;
-
-const mediaOther = import.meta.glob(
-    '/src/feeds/**/*.{gif,svg,mp4,webm}',
-    { query: '?url', import: 'default', eager: true }
-) as Record<string, string>;
-
 export function escapeHtml(str: string): string {
     return str
         .replaceAll('&', '&amp;')
@@ -74,10 +62,9 @@ export function absolutizeHtml(html: string): string {
 
 function mediaHtml(post: Post): string {
     return post.media.map(media => {
-        const key = `/src/feeds/${post.feed.id}/${post.id}/${media.id}${media.extension.toLowerCase()}`;
-        const image = mediaImages[key]?.img.src;
+        const image = typeof media.src === "object" ? media.src.img.src : undefined;
         if (image) return `<p><img src="${image}" alt=""></p>`;
-        const other = mediaOther[key];
+        const other = typeof media.src === "string" ? media.src : undefined;
         if (other?.match(/\.(mp4|webm)$/)) {
             return `<p><video src="${other}" controls></video></p>`;
         }

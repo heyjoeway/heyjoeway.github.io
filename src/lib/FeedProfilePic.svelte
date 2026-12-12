@@ -11,20 +11,7 @@
     width: size,
     height: size
 })}>
-    {#await import(`../../src/feeds/${feed.id}/pfp.jpg?as=run`) then { default: pfpSrc }}
-        <Image width={size} height={size} src={pfpSrc} enableLightbox={false} />
-    {:catch}
-        {#await import(`../../src/feeds/${feed.id}/pfp.jpeg?as=run`) then { default: pfpSrc }}
-            <Image width={size} height={size} src={pfpSrc} enableLightbox={false} />
-        {:catch}
-            {#await import(`../../src/feeds/${feed.id}/pfp.png?as=run`) then { default: pfpSrc }}
-                <Image width={size} height={size} src={pfpSrc} enableLightbox={false} />
-            {:catch}
-                <!-- webp goes at the bottom WHERE IT BELONGS -->
-                {#await import(`../../src/feeds/${feed.id}/pfp.webp?as=run`) then { default: pfpSrc }}
-                    <Image width={size} height={size} src={pfpSrc} enableLightbox={false} />
-                {/await}
-            {/await}
-        {/await}
-    {/await}
+    {#if feed.pfp}
+        <Image width={size} height={size} src={feed.pfp} enableLightbox={false} />
+    {/if}
 </div>
