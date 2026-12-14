@@ -5,6 +5,7 @@
     import Layout from "$lib/Layout.svelte";
 
     import FeedHeader from "$lib/FeedHeader.svelte";
+    import PageTitle from "$lib/PageTitle.svelte";
     import Center from "$lib/Center.svelte";
 
     import PostEditor from '$lib/PostEditor.svelte';
@@ -13,6 +14,8 @@
 
     
 </script>
+
+<PageTitle page={data.meta.title} />
 
 <Layout bgText={data.id}>
     <FeedHeader feed={data} />

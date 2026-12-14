@@ -2,6 +2,7 @@
 	import ArticleLayout from "$lib/ArticleLayout.svelte";
 	import ArticleFeed from "$lib/ArticleFeed.svelte";
 	import Button from "$joeysvelte/Button.svelte";
+	import PageTitle from "$lib/PageTitle.svelte";
 	
 	export let data;
 	
@@ -12,6 +13,7 @@
 		(article) => !article.fm?.pinned
 	);
 </script>
+<PageTitle page="Articles" />
 <ArticleLayout data={data}>
 	{#if articlesPinned.length > 0}
 		<h1>Pinned Articles</h1>
