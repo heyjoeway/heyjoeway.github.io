@@ -2,11 +2,14 @@
 	import Layout from "$lib/Layout.svelte";
 	import ArticleFeed from "$lib/ArticleFeed.svelte";
 	import Button from "$joeysvelte/Button.svelte";
+	import PageTitle from "$lib/PageTitle.svelte";
 	
 	export let data;
 	
 	$: rss = `/category/${data.slug}/feed.rss`;
 </script>
+
+<PageTitle page="Category: {data.slug}" />
 
 <svelte:head>
 	<link rel="alternate" type="application/rss+xml" title="heyjoeway: articles - {data.slug}" href={rss}>

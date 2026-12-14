@@ -60,6 +60,7 @@
 	import ArticleLayout from "$lib/ArticleLayout.svelte";
 	import { strToTagDetails } from "$lib/Tags";
 	import Comments from "$lib/Comments.svelte";
+	import PageTitle from "$lib/PageTitle.svelte";
 	import Image from "$lib/Image.svelte";
 
 	import imgSlop from "./slopadvisory.png?as=run";
@@ -76,6 +77,8 @@
 	];
 	
 </script>
+
+<PageTitle page={data.fm.title} />
 
 <ArticleLayout data={data} bgText={bgText}>
 	<div class="header-container">

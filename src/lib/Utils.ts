@@ -82,3 +82,22 @@ export function editFrontmatter(mdStr: string, fm: Record<string, any>): string 
 	const newFm = { ...oldFm, ...fm };
 	return addFrontmatter(content, newFm);
 }
+// Plain-text excerpt of some HTML, e.g. for titles of untitled posts
+export function htmlExcerpt(html: string, maxLength = 60): string {
+    const entities: Record<string, string> = {
+        amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", "#39": "'", nbsp: " "
+    };
+    const text = html
+        // Block-level boundaries become spaces; inline tags (e.g. highlighted
+        // code spans) are dropped so they don't split words
+        .replace(/<(br|hr|\/?(p|div|li|ul|ol|pre|h[1-6]|blockquote|tr|td|th))\b[^>]*>/gi, " ")
+        .replace(/<[^>]*>/g, "")
+        .replace(/&(#?\w+);/g, (match, name) => entities[name] ?? match)
+        .replace(/\s+/g, " ")
+        .trim();
+    if (text.length <= maxLength) return text;
+    // Cut at a word boundary where possible
+    const cut = text.slice(0, maxLength);
+    const lastSpace = cut.lastIndexOf(" ");
+    return (lastSpace > maxLength / 2 ? cut.slice(0, lastSpace) : cut) + "…";
+}

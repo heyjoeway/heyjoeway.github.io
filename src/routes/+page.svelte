@@ -1,12 +1,14 @@
 <script lang="ts">
     import Center from "$lib/Center.svelte";
 	import Layout from "$lib/Layout.svelte";
+	import PageTitle from "$lib/PageTitle.svelte";
     import { default as SV$Post } from "$lib/Post.svelte";
 	import type { Post } from "$lib/Feed.ts";
     import Masonry from 'svelte-bricks'
 	
 	export let data;
 </script>
+<PageTitle />
 <Layout>
 	<h1>Recent Posts</h1>
 	{#if data.posts && data.posts.length > 0}
