@@ -1,0 +1,1 @@
+import{c as m,a as s}from"./disclose-version.BWKALs1m.js";import"./legacy.BjqbJtCl.js";import{f}from"./runtime.CFDQjCt5.js";import{s as e}from"./Button.svelte_svelte_type_style_lang.B9BofPaW.js";function l(a,r){var o=m(),t=f(o);e(t,r,"default",{},null),s(a,o)}export{l as M};
