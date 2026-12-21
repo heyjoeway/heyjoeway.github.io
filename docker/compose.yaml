@@ -1,0 +1,32 @@
+# Dev/editing container for the site: runs the Vite dev server (with the
+# in-browser post editor) and auto-commits + pushes changes back to GitHub.
+#
+# The image only holds Node and git. The repo itself is cloned into the
+# "site" volume on first start, so edits survive rebuilds and redeploys.
+#
+# Set these in the project's .env (in Arcane: the project's .env editor):
+#   GITHUB_TOKEN  token with push access to the repo (leave unset to never push)
+#   GIT_NAME      commit author name
+#   GIT_EMAIL     commit author email
+#   PORT          host port for the dev server (default 5173)
+
+name: heyjoeway-site
+
+services:
+  site:
+    build: .
+    pull_policy: build
+    restart: unless-stopped
+    ports:
+      - "${PORT:-5173}:5173"
+    environment:
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+      GIT_NAME: ${GIT_NAME:-}
+      GIT_EMAIL: ${GIT_EMAIL:-}
+      REPO_URL: ${REPO_URL:-https://github.com/heyjoeway/heyjoeway.github.io.git}
+      REPO_BRANCH: ${REPO_BRANCH:-master}
+    volumes:
+      - site:/app
+
+volumes:
+  site:
